@@ -21,4 +21,5 @@ El LIDAR tiene varios usos, incluyendo:
 En resumen, el LIDAR es una tecnología versátil que se utiliza en una amplia variedad de aplicaciones para generar mapas tridimensionales precisos y detallados del entorno.
 
 ![Uso del sensor LIDAR en la industria automotriz](https://groundtruthautonomy.com/wp-content/uploads/2021/05/k.gif)
+**Ejemplo del uso del sensor LIDAR en la industria automotriz. **
 
