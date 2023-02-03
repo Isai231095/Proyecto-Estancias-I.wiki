@@ -27,3 +27,5 @@ En resumen, el LIDAR es una tecnología versátil que se utiliza en una amplia v
 ## Objetivo
 
 Se expuso anteriormente lo que es un sensor LIDAR y como es que se usa regularmente o en la industria actual, se ha tenido acceso a dos tipos de sensores LIDAR más pequeños, con el objetivo de ayudarnos a poder realizar proyectos en conjunto a una menor escala y poder desde escanear un cuarto y medir la distancia o profundidad de un lugar u objeto, en esta WIKI se proporcionaran tanto detalles de uso con Arduino y ESP32 que son herramientas de hardware que nos ayudaran a crear proyectos interactivos inclusive sin la necesidad de tener conocimiento previos de electronica, el ESP32 es muy similar al Arduino,aunque eso si cabe recalcar que a diferencia de este el ESP32 es mas veloz a la hora de leer datos. Los sensores con los cuales trabajaremos seran en priemer lugar el RPLidar 360° y el Lidar LITE v3.
+
+![](https://github.com/Isai231095/Proyecto-Estancias-I/blob/master/RPLidar%20360%C2%B0/RPLidar.png?raw=true)
